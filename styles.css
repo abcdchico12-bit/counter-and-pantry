@@ -606,6 +606,10 @@ a {
   font-size: 13px;
 }
 
+.cta-row .btn:only-child {
+  grid-column: 1 / -1;
+}
+
 /* Guides Grid (MyDomaine Internal Linking Model) */
 .guides-grid {
   display: grid;
