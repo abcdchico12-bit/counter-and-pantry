@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abcdchico12-bit.github.io/counter-and-pantry/sitemap.xml
